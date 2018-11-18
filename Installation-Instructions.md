@@ -37,3 +37,35 @@ To upgrade score (when a new version becomes available) type
 conda activate score 
 conda upgrade -c memdynlab score
 ```
+
+### Installation from sources
+
+This method is intended for experienced users/developers. We will assume the source tree lives in ~/src, so type
+```
+mkdir -p ~/src
+cd ~/src
+```
+
+1) Clone the repository (or even better, [fork](https://help.github.com/articles/fork-a-repo/) it first, if you intend to modify it, and type 
+```
+git clone https://github.com/MemDynLab/score.git
+``` 
+(if you have forked it, replace `MemDynLab` with your username
+
+2) Get in the source directory by typing 
+```
+cd score
+```
+
+3) Create a virtual environment with the necessary packages by typing
+```
+conda env create -n score -f environment.yml
+```
+(confirm when asked)
+
+4) Install the software by typing 
+```
+python setup.py install
+```
+
+5) You have to install by hand some necessary files, to a standard system directory 
