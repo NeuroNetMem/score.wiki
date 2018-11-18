@@ -69,3 +69,9 @@ python setup.py install
 ```
 
 5) You have to install by hand some necessary files, to a standard system directory 
+```
+cp score_behavior/score_config.json ~/.local/share/Score
+cd score_behavior/resources
+cp -r objects ~/.local/share/Score
+
+6) an example csv sheet is to be found in `score_behavior/resources/csv`
